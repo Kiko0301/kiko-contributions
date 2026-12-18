@@ -1,0 +1,30 @@
+name: Refresh public contributions
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+concurrency:
+  group: contributions-main
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main' && github.repository == 'Kiko0301/kiko-contributions'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Read public merged PRs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B collect.py
+      - name: Commit just the validated public snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- contributions.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh public PR statistics"
+          git push origin HEAD:main
