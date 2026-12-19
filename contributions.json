@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "login": "Kiko0301",
-  "generated_at": "2026-12-19T20:30:34+08:00",
-  "window_start": "2026-11-20",
-  "total": 194,
+  "generated_at": "2026-12-20T05:29:02+08:00",
+  "window_start": "2026-11-21",
+  "total": 196,
   "repo_count": 8,
-  "last_30_days": 134,
+  "last_30_days": 132,
   "repositories": [
     {
       "name": "agentscope-ai/agentscope",
@@ -163,6 +163,37 @@
       ]
     },
     {
+      "name": "bytedance/deer-flow",
+      "count": 10,
+      "latest": [
+        {
+          "number": 9410,
+          "title": "fix(agents): keep unnamed tool results from displacing named results during replay",
+          "merged_at": "2026-12-19T13:04:46+00:00"
+        },
+        {
+          "number": 9329,
+          "title": "fix(browserless): preserve provider HTTP failures in fetch and capture results",
+          "merged_at": "2026-12-19T12:55:50+00:00"
+        },
+        {
+          "number": 9393,
+          "title": "docs(mcp): fix bearer header examples for tool discovery",
+          "merged_at": "2026-12-17T07:00:02+00:00"
+        },
+        {
+          "number": 9073,
+          "title": "fix(scripts): recompute extras after deferred config upgrade and document host env",
+          "merged_at": "2026-12-16T01:09:21+00:00"
+        },
+        {
+          "number": 9023,
+          "title": "fix(runtime): include interrupted, timed-out, and paused runs in thread token usage",
+          "merged_at": "2026-12-12T15:10:30+00:00"
+        }
+      ]
+    },
+    {
       "name": "PrefectHQ/fastmcp",
       "count": 9,
       "latest": [
@@ -190,37 +221,6 @@
           "number": 6986,
           "title": "Respect optional server capabilities in CLI listings",
           "merged_at": "2026-12-08T01:55:40+00:00"
-        }
-      ]
-    },
-    {
-      "name": "bytedance/deer-flow",
-      "count": 8,
-      "latest": [
-        {
-          "number": 9393,
-          "title": "docs(mcp): fix bearer header examples for tool discovery",
-          "merged_at": "2026-12-17T07:00:02+00:00"
-        },
-        {
-          "number": 9073,
-          "title": "fix(scripts): recompute extras after deferred config upgrade and document host env",
-          "merged_at": "2026-12-16T01:09:21+00:00"
-        },
-        {
-          "number": 9023,
-          "title": "fix(runtime): include interrupted, timed-out, and paused runs in thread token usage",
-          "merged_at": "2026-12-12T15:10:30+00:00"
-        },
-        {
-          "number": 9021,
-          "title": "fix(scripts): avoid uv index resolution during config upgrades",
-          "merged_at": "2026-12-07T12:53:20+00:00"
-        },
-        {
-          "number": 7418,
-          "title": "fix(memory): keep sample import backups unique per run",
-          "merged_at": "2026-10-24T13:50:27+00:00"
         }
       ]
     },
