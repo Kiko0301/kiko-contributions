@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "login": "Kiko0301",
-  "generated_at": "2026-12-20T13:17:35+08:00",
+  "generated_at": "2026-12-20T20:36:56+08:00",
   "window_start": "2026-11-21",
-  "total": 196,
+  "total": 197,
   "repo_count": 8,
-  "last_30_days": 132,
+  "last_30_days": 133,
   "repositories": [
     {
       "name": "agentscope-ai/agentscope",
@@ -164,8 +164,13 @@
     },
     {
       "name": "bytedance/deer-flow",
-      "count": 10,
+      "count": 11,
       "latest": [
+        {
+          "number": 9518,
+          "title": "fix(coordination): read task revisions and worker state from one snapshot",
+          "merged_at": "2026-12-20T11:29:39+00:00"
+        },
         {
           "number": 9410,
           "title": "fix(agents): keep unnamed tool results from displacing named results during replay",
@@ -185,11 +190,6 @@
           "number": 9073,
           "title": "fix(scripts): recompute extras after deferred config upgrade and document host env",
           "merged_at": "2026-12-16T01:09:21+00:00"
-        },
-        {
-          "number": 9023,
-          "title": "fix(runtime): include interrupted, timed-out, and paused runs in thread token usage",
-          "merged_at": "2026-12-12T15:10:30+00:00"
         }
       ]
     },
