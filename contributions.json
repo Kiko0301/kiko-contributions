@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "login": "Kiko0301",
-  "generated_at": "2026-12-21T13:53:52+08:00",
+  "generated_at": "2026-12-21T23:46:39+08:00",
   "window_start": "2026-11-22",
-  "total": 198,
+  "total": 199,
   "repo_count": 8,
-  "last_30_days": 132,
+  "last_30_days": 133,
   "repositories": [
     {
       "name": "agentscope-ai/agentscope",
@@ -164,8 +164,13 @@
     },
     {
       "name": "bytedance/deer-flow",
-      "count": 11,
+      "count": 12,
       "latest": [
+        {
+          "number": 9556,
+          "title": "fix(scripts): detect uv extras in single-line flow-style YAML mappings",
+          "merged_at": "2026-12-21T09:49:12+00:00"
+        },
         {
           "number": 9518,
           "title": "fix(coordination): read task revisions and worker state from one snapshot",
@@ -185,11 +190,6 @@
           "number": 9393,
           "title": "docs(mcp): fix bearer header examples for tool discovery",
           "merged_at": "2026-12-17T07:00:02+00:00"
-        },
-        {
-          "number": 9073,
-          "title": "fix(scripts): recompute extras after deferred config upgrade and document host env",
-          "merged_at": "2026-12-16T01:09:21+00:00"
         }
       ]
     },
