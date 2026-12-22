@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "login": "Kiko0301",
-  "generated_at": "2026-12-22T22:21:15+08:00",
-  "window_start": "2026-11-23",
-  "total": 201,
+  "generated_at": "2026-12-23T07:18:32+08:00",
+  "window_start": "2026-11-24",
+  "total": 202,
   "repo_count": 8,
-  "last_30_days": 135,
+  "last_30_days": 132,
   "repositories": [
     {
       "name": "agentscope-ai/agentscope",
@@ -71,8 +71,13 @@
     },
     {
       "name": "Tencent/teamai-cli",
-      "count": 28,
+      "count": 29,
       "latest": [
+        {
+          "number": 2590,
+          "title": "fix(docs): check anchors in mixed-case Markdown extensions",
+          "merged_at": "2026-12-22T16:23:11+00:00"
+        },
         {
           "number": 2381,
           "title": "fix(ci): exit nonzero when `ci write` cannot push the team repo",
@@ -92,11 +97,6 @@
           "number": 2126,
           "title": "fix(pull): fail when team configuration cannot be read",
           "merged_at": "2026-12-10T14:10:50+00:00"
-        },
-        {
-          "number": 2123,
-          "title": "fix(stats): refuse unreadable scope configuration",
-          "merged_at": "2026-12-10T14:10:23+00:00"
         }
       ]
     },
