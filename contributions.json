@@ -1,16 +1,21 @@
 {
   "schema_version": 1,
   "login": "Kiko0301",
-  "generated_at": "2026-12-25T07:04:37+08:00",
+  "generated_at": "2026-12-25T14:25:50+08:00",
   "window_start": "2026-11-26",
-  "total": 202,
+  "total": 203,
   "repo_count": 8,
-  "last_30_days": 112,
+  "last_30_days": 113,
   "repositories": [
     {
       "name": "agentscope-ai/agentscope",
-      "count": 77,
+      "count": 78,
       "latest": [
+        {
+          "number": 3684,
+          "title": "fix(tool): keep the basic tool group when the toolkit is cleared",
+          "merged_at": "2026-12-25T03:31:54+00:00"
+        },
         {
           "number": 4355,
           "title": "fix(state): keep running tool results unfinished",
@@ -30,11 +35,6 @@
           "number": 4300,
           "title": "fix(workspace): seed skills that share a directory name",
           "merged_at": "2026-12-09T07:26:48+00:00"
-        },
-        {
-          "number": 4313,
-          "title": "fix(formatter): skip audio Volcengine cannot encode instead of raising",
-          "merged_at": "2026-12-09T06:11:48+00:00"
         }
       ]
     },
