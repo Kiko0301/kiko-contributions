@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "login": "Kiko0301",
-  "generated_at": "2026-12-27T06:02:19+08:00",
+  "generated_at": "2026-12-27T13:59:18+08:00",
   "window_start": "2026-11-28",
-  "total": 203,
-  "repo_count": 8,
-  "last_30_days": 91,
+  "total": 207,
+  "repo_count": 9,
+  "last_30_days": 95,
   "repositories": [
     {
       "name": "agentscope-ai/agentscope",
@@ -71,8 +71,18 @@
     },
     {
       "name": "Tencent/teamai-cli",
-      "count": 29,
+      "count": 31,
       "latest": [
+        {
+          "number": 2675,
+          "title": "fix(dashboard): detect self-improvement jobs in the CNB directory",
+          "merged_at": "2026-12-27T05:57:40+00:00"
+        },
+        {
+          "number": 2677,
+          "title": "fix(pi): preserve session renames across branch changes",
+          "merged_at": "2026-12-27T05:52:40+00:00"
+        },
         {
           "number": 2590,
           "title": "fix(docs): check anchors in mixed-case Markdown extensions",
@@ -87,16 +97,6 @@
           "number": 2366,
           "title": "fix(digest): score a skill with no lastUsed as stale, not NaN",
           "merged_at": "2026-12-10T14:23:50+00:00"
-        },
-        {
-          "number": 2143,
-          "title": "fix(models): preserve protocols when editing profile metadata",
-          "merged_at": "2026-12-10T14:12:38+00:00"
-        },
-        {
-          "number": 2126,
-          "title": "fix(pull): fail when team configuration cannot be read",
-          "merged_at": "2026-12-10T14:10:50+00:00"
         }
       ]
     },
@@ -221,6 +221,22 @@
           "number": 6986,
           "title": "Respect optional server capabilities in CLI listings",
           "merged_at": "2026-12-08T01:55:40+00:00"
+        }
+      ]
+    },
+    {
+      "name": "opensandbox-group/OpenSandbox",
+      "count": 2,
+      "latest": [
+        {
+          "number": 4209,
+          "title": "test(sdk-go): verify file transfers preserve structured API errors",
+          "merged_at": "2026-12-27T04:57:28+00:00"
+        },
+        {
+          "number": 4208,
+          "title": "docs(fast-sandbox): clarify the current single-replica requirement",
+          "merged_at": "2026-12-27T04:25:04+00:00"
         }
       ]
     },
