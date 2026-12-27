@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "login": "Kiko0301",
-  "generated_at": "2026-12-27T13:59:18+08:00",
+  "generated_at": "2026-12-27T21:37:16+08:00",
   "window_start": "2026-11-28",
-  "total": 207,
+  "total": 211,
   "repo_count": 9,
-  "last_30_days": 95,
+  "last_30_days": 99,
   "repositories": [
     {
       "name": "agentscope-ai/agentscope",
@@ -71,32 +71,32 @@
     },
     {
       "name": "Tencent/teamai-cli",
-      "count": 31,
+      "count": 35,
       "latest": [
+        {
+          "number": 2661,
+          "title": "fix(env): remove the shell loader block when the last scope opts out",
+          "merged_at": "2026-12-27T06:02:26+00:00"
+        },
+        {
+          "number": 2667,
+          "title": "fix(hermes): read coding sessions without the created_source column",
+          "merged_at": "2026-12-27T06:02:03+00:00"
+        },
+        {
+          "number": 2673,
+          "title": "fix(dashboard): count the slash command without its caveat and output",
+          "merged_at": "2026-12-27T06:01:52+00:00"
+        },
+        {
+          "number": 2674,
+          "title": "fix(docs): report fragment links to missing Markdown pages",
+          "merged_at": "2026-12-27T06:01:41+00:00"
+        },
         {
           "number": 2675,
           "title": "fix(dashboard): detect self-improvement jobs in the CNB directory",
           "merged_at": "2026-12-27T05:57:40+00:00"
-        },
-        {
-          "number": 2677,
-          "title": "fix(pi): preserve session renames across branch changes",
-          "merged_at": "2026-12-27T05:52:40+00:00"
-        },
-        {
-          "number": 2590,
-          "title": "fix(docs): check anchors in mixed-case Markdown extensions",
-          "merged_at": "2026-12-22T16:23:11+00:00"
-        },
-        {
-          "number": 2381,
-          "title": "fix(ci): exit nonzero when `ci write` cannot push the team repo",
-          "merged_at": "2026-12-10T14:25:58+00:00"
-        },
-        {
-          "number": 2366,
-          "title": "fix(digest): score a skill with no lastUsed as stale, not NaN",
-          "merged_at": "2026-12-10T14:23:50+00:00"
         }
       ]
     },
