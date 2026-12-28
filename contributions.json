@@ -1,16 +1,21 @@
 {
   "schema_version": 1,
   "login": "Kiko0301",
-  "generated_at": "2026-12-28T06:27:47+08:00",
+  "generated_at": "2026-12-28T14:56:18+08:00",
   "window_start": "2026-11-29",
-  "total": 211,
+  "total": 213,
   "repo_count": 9,
-  "last_30_days": 99,
+  "last_30_days": 101,
   "repositories": [
     {
       "name": "agentscope-ai/agentscope",
-      "count": 78,
+      "count": 79,
       "latest": [
+        {
+          "number": 4136,
+          "title": "fix(middleware): key the RAG scratchpad by agent so shared instances stay isolated",
+          "merged_at": "2026-12-28T03:03:45+00:00"
+        },
         {
           "number": 3684,
           "title": "fix(tool): keep the basic tool group when the toolkit is cleared",
@@ -30,11 +35,6 @@
           "number": 3528,
           "title": "fix(embedding): declare retryable exceptions for Gemini and Ollama models",
           "merged_at": "2026-12-17T08:30:31+00:00"
-        },
-        {
-          "number": 4300,
-          "title": "fix(workspace): seed skills that share a directory name",
-          "merged_at": "2026-12-09T07:26:48+00:00"
         }
       ]
     },
@@ -133,8 +133,13 @@
     },
     {
       "name": "volcengine/OpenViking",
-      "count": 16,
+      "count": 17,
       "latest": [
+        {
+          "number": 9580,
+          "title": "fix(bot): use portable session IDs for explicit memory commits",
+          "merged_at": "2026-12-28T06:50:13+00:00"
+        },
         {
           "number": 8407,
           "title": "fix(oidc): keep JWKS keys that omit the optional alg member",
@@ -154,11 +159,6 @@
           "number": 8704,
           "title": "fix(parse): exclude tilde and attributed fenced code from heading detection",
           "merged_at": "2026-12-02T02:35:16+00:00"
-        },
-        {
-          "number": 8486,
-          "title": "fix(viking_fs): apply delegated GLOBAL policy scope in search",
-          "merged_at": "2026-12-02T02:18:24+00:00"
         }
       ]
     },
