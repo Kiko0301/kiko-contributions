@@ -1,16 +1,21 @@
 {
   "schema_version": 1,
   "login": "Kiko0301",
-  "generated_at": "2026-12-29T15:23:58+08:00",
-  "window_start": "2026-11-30",
-  "total": 215,
-  "repo_count": 9,
-  "last_30_days": 103,
+  "generated_at": "2026-12-30T04:09:04+08:00",
+  "window_start": "2026-12-01",
+  "total": 219,
+  "repo_count": 11,
+  "last_30_days": 93,
   "repositories": [
     {
       "name": "agentscope-ai/agentscope",
-      "count": 80,
+      "count": 81,
       "latest": [
+        {
+          "number": 3698,
+          "title": "fix(agent): truncate external execution results too",
+          "merged_at": "2026-12-29T09:14:51+00:00"
+        },
         {
           "number": 3686,
           "title": "fix(memory): resolve memory entries under a relative workdir",
@@ -30,11 +35,6 @@
           "number": 4355,
           "title": "fix(state): keep running tool results unfinished",
           "merged_at": "2026-12-21T03:33:23+00:00"
-        },
-        {
-          "number": 4798,
-          "title": "fix(embedding): normalize DashScope media types before batching and formatting",
-          "merged_at": "2026-12-17T12:14:57+00:00"
         }
       ]
     },
@@ -237,6 +237,33 @@
           "number": 4208,
           "title": "docs(fast-sandbox): clarify the current single-replica requirement",
           "merged_at": "2026-12-27T04:25:04+00:00"
+        }
+      ]
+    },
+    {
+      "name": "trycua/cua",
+      "count": 2,
+      "latest": [
+        {
+          "number": 11214,
+          "title": "fix(cua-driver): keep skill hints on the local CLI for source builds",
+          "merged_at": "2026-12-29T13:27:26+00:00"
+        },
+        {
+          "number": 11211,
+          "title": "fix(cua-driver): use the shipped CLI name in release installer messages",
+          "merged_at": "2026-12-29T13:05:55+00:00"
+        }
+      ]
+    },
+    {
+      "name": "a2aproject/a2a-python",
+      "count": 1,
+      "latest": [
+        {
+          "number": 1775,
+          "title": "fix(migrations): honor an empty default owner in a2a-db",
+          "merged_at": "2026-12-29T11:53:50+00:00"
         }
       ]
     },
