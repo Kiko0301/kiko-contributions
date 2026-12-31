@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "login": "Kiko0301",
-  "generated_at": "2026-12-31T14:49:21+08:00",
-  "window_start": "2026-12-02",
-  "total": 225,
-  "repo_count": 11,
-  "last_30_days": 99,
+  "generated_at": "2027-01-01T03:58:46+08:00",
+  "window_start": "2026-12-03",
+  "total": 227,
+  "repo_count": 12,
+  "last_30_days": 97,
   "repositories": [
     {
       "name": "agentscope-ai/agentscope",
@@ -242,6 +242,22 @@
           "number": 4208,
           "title": "docs(fast-sandbox): clarify the current single-replica requirement",
           "merged_at": "2026-12-27T04:25:04+00:00"
+        }
+      ]
+    },
+    {
+      "name": "docling-project/docling",
+      "count": 2,
+      "latest": [
+        {
+          "number": 6405,
+          "title": "fix(jats): keep footnotes on tables published as images",
+          "merged_at": "2026-12-31T13:05:39+00:00"
+        },
+        {
+          "number": 6406,
+          "title": "fix(datamodel): detect UTF-16 XML with a byte-order mark",
+          "merged_at": "2026-12-31T13:00:17+00:00"
         }
       ]
     },
