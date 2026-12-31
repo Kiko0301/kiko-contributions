@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "login": "Kiko0301",
-  "generated_at": "2026-12-31T07:30:11+08:00",
+  "generated_at": "2026-12-31T14:49:21+08:00",
   "window_start": "2026-12-02",
-  "total": 224,
+  "total": 225,
   "repo_count": 11,
-  "last_30_days": 98,
+  "last_30_days": 99,
   "repositories": [
     {
       "name": "agentscope-ai/agentscope",
@@ -226,8 +226,13 @@
     },
     {
       "name": "opensandbox-group/OpenSandbox",
-      "count": 2,
+      "count": 3,
       "latest": [
+        {
+          "number": 4202,
+          "title": "fix(sdk-go): return foreground commands on explicit exit status",
+          "merged_at": "2026-12-31T02:26:16+00:00"
+        },
         {
           "number": 4209,
           "title": "test(sdk-go): verify file transfers preserve structured API errors",
