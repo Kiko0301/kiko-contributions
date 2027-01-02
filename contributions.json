@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "login": "Kiko0301",
-  "generated_at": "2027-01-02T14:45:24+08:00",
-  "window_start": "2026-12-04",
+  "generated_at": "2027-01-03T02:34:34+08:00",
+  "window_start": "2026-12-05",
   "total": 227,
   "repo_count": 12,
-  "last_30_days": 87,
+  "last_30_days": 68,
   "repositories": [
     {
       "name": "agentscope-ai/agentscope",
